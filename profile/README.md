@@ -1,24 +1,32 @@
 <p align="center">
-  <img src="banniere-github.png" alt="Agalliao Engine" width="100%">
+  <img src="beelory-games-logo-black.png" alt="Beelory Games" width="220" />
 </p>
 
-# Agalliao Engine
+<h1 align="center">Beelory Games</h1>
 
-**A Rust-native game engine, built to scale from modest hardware to powerful PCs.**
+<p align="center">
+  <strong>Building ambitious games and creative technology.</strong>
+</p>
 
-Agalliao Engine is an independent game engine written in Rust, with **Sensei Graph**, its own visual language for building gameplay logic without giving up performance or control.
+Beelory Games is the games subsidiary of **Beelory**, a future multi-sector parent company. We design and develop games, interactive experiences and the technology behind them.
 
-## What we are building
+## Flagship product
 
-- A lightweight, performant engine core in Rust
-- **Sensei Graph** - visual scripting for gameplay, materials, particles, audio and physics
-- A professional editor and Hub for creating, testing and exporting games
-- Graceful scaling across hardware: full quality on powerful PCs, smooth performance on modest GPUs
+### Agalliao Engine
 
-## Status
+Agalliao Engine is our Rust-native game engine, created to give developers a fast, lightweight and professional tool for building games. It includes **Sensei Graph**, our original visual language for gameplay creation.
 
-Agalliao Engine is in active development (alpha). This organization is its official home - public repositories, releases and documentation will appear here as the engine matures.
+## What we build
+
+- Games and interactive experiences
+- Game engine technology
+- Visual gameplay tools
+- Creative production tools
+
+## Vision
+
+Create a serious, independent games company with original technology, strong artistic identity and products built for developers and players worldwide.
 
 ---
 
-*Build - Create - Play*
+<p align="center">Beelory Games - A Beelory company</p>
