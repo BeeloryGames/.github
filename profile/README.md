@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="beelory-games-logo-black.png" alt="Beelory Games" width="220" />
+  <img src="beelory-games-banner.png" alt="Beelory Games" width="100%" />
 </p>
 
 <h1 align="center">Beelory Games</h1>
